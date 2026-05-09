@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>痛風與健康飲食</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Microsoft JhengHei", "PingFang TC", "Heiti TC", sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background: #f9fbf9;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: white;
+      color: #22c55e;
+      padding: 14px 36px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 0;
+      background: white;
+    }
+
+    section:nth-child(even) {
+      background: #f9fbf9;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #166534;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      transition: all 0.3s;
+      border-left: 4px solid #22c55e;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+      color: #166534;
+    }
+
+    .card.high-purine {
+      border-left-color: #ef4444;
+    }
+
+    .card.high-purine h3 {
+      color: #dc2626;
+    }
+
+    .card.low-purine {
+      border-left-color: #22c55e;
+    }
+
+    .card ul {
+      list-style-position: inside;
+      margin-top: 10px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    /* Tables */
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    th {
+      background: #22c55e;
+      color: white;
+      padding: 15px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .th-high {
+      background: #ef4444;
+    }
+
+    td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    tr:nth-child(even) {
+      background: #f9fbf9;
+    }
+
+    tr:hover {
+      background: #f0fdf4;
+    }
+
+    /* Lists */
+    .tips-list {
+      list-style: none;
+      counter-reset: tip-counter;
+    }
+
+    .tips-list li {
+      position: relative;
+      padding-left: 50px;
+      margin-bottom: 15px;
+    }
+
+    .tips-list li::before {
+      counter-increment: tip-counter;
+      content: counter(tip-counter);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 35px;
+      height: 35px;
+      background: #22c55e;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 35px;
+      font-weight: 600;
+    }
+
+    .tips-list strong {
+      color: #166534;
+    }
+
+    /* Error Habits */
+    .error-item {
+      background: white;
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      border-left: 4px solid #ef4444;
+    }
+
+    .error-item strong {
+      color: #dc2626;
+    }
+
+    /* Two Columns */
+    .two-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    /* Footer */
+    footer {
+      background: #166534;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    footer .tagline {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      h2 {
+        font-size: 1.6rem;
+      }
+
+      section {
+        padding: 40px 0;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .two-cols {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>痛風與健康飲食</h1>
+      <p>了解痛風、避免高嘌呤食物、學習均衡飲食，減少發作風險</p>
+      <a href="#what-is" class="cta-btn">立即了解</a>
+    </div>
+  </section>
+
+  <!-- What is Gout -->
+  <section id="what-is">
+    <div class="container">
+      <h2>什麼是痛風？</h2>
+      <p class="section-intro">
+        痛風係一種尿酸代謝異常導致嘅關節炎，當尿酸過高時會喺關節形成結晶，引發紅腫和劇烈疼痛。
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>⚡ 尿酸過高</h3>
+          <p>身體代謝產生過多尿酸，或腎臟無法有效排出。</p>
+        </div>
+        <div class="card">
+          <h3>💥 結晶形成</h3>
+          <p>尿酸結晶沉積喺關節，尤其大腳趾、膝蓋、手肘。</p>
+        </div>
+        <div class="card">
+          <h3>🔴 發炎疼痛</h3>
+          <p>結晶引發發炎反應，導致紅腫熱痛。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Purine and Gout -->
+  <section>
+    <div class="container">
+      <h2>痛風與嘌呤的關係</h2>
+      <p class="section-intro">
+        嘌呤經代謝後會變成尿酸。攝取過多嘌呤會令尿酸上升，增加痛風發作風險。
+      </p>
+      <div style="text-align: center; font-size: 1.2rem; margin: 30px 0;">
+        <span style="background: #fed7aa; padding: 15px 25px; border-radius: 10px; margin: 5px;">嘌呤</span>
+        <span style="margin: 0 15px;">→</span>
+        <span style="background: #fecaca; padding: 15px 25px; border-radius: 10px; margin: 5px;">尿酸上升</span>
+        <span style="margin: 0 15px;">→</span>
+        <span style="background: #fca5a5; padding: 15px 25px; border-radius: 10px; margin: 5px;">痛風風險</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- High Purine Foods -->
+  <section>
+    <div class="container">
+      <h2>⚠️ 高嘌呤食物（痛風風險）</h2>
+      <p class="section-intro">這些食物嘌呤含量高，痛風患者應該避免或嚴格限制。</p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th class="th-high">類別</th>
+              <th class="th-high">高嘌呤食物例子</th>
+              <th class="th-high">建議</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>內臟</strong></td>
+              <td>肝、腎、心、腦、腸</td>
+              <td>❌ 完全避免</td>
+            </tr>
+            <tr>
+              <td><strong>特定海鮮</strong></td>
+              <td>沙甸魚、鳳尾魚、鯷魚、蛤蜊、干貝、蝦醬、乾魷魚</td>
+              <td>❌ 避免或嚴重限制</td>
+            </tr>
+            <tr>
+              <td><strong>濃湯與高湯</strong></td>
+              <td>肉湯、老火湯、濃肉汁、火鍋湯</td>
+              <td>❌ 避免</td>
+            </tr>
+            <tr>
+              <td><strong>酒精</strong></td>
+              <td>啤酒、烈酒</td>
+              <td>❌ 避免（尤其啤酒）</td>
+            </tr>
+            <tr>
+              <td><strong>其他</strong></td>
+              <td>酵母粉、濃肉類醬汁</td>
+              <td>❌ 限制</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Low Purine Foods -->
+  <section>
+    <div class="container">
+      <h2>✅ 低嘌呤食物（較適合痛風患者）</h2>
+      <p class="section-intro">這些食物嘌呤含量低，痛風患者可以適量攝取。</p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>類別</th>
+              <th>低嘌呤食物例子</th>
+              <th>建議</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>蔬菜</strong></td>
+              <td>白菜、生菜、菠菜、青椒、西紅柿、胡蘿蔔</td>
+              <td>✅ 可多食</td>
+            </tr>
+            <tr>
+              <td><strong>水果</strong></td>
+              <td>蘋果、香蕉、梨、橙子、西瓜</td>
+              <td>✅ 適量攝取</td>
+            </tr>
+            <tr>
+              <td><strong>穀物</strong></td>
+              <td>白米、糙米、全麥麵包、意粉</td>
+              <td>✅ 主力主食</td>
+            </tr>
+            <tr>
+              <td><strong>蛋白質</strong></td>
+              <td>豆腐、豆漿、蛋、低脂奶、雞胸肉（適量）</td>
+              <td>✅ 適量攝取</td>
+            </tr>
+            <tr>
+              <td><strong>飲品</strong></td>
+              <td>清水、淡茶、低脂奶</td>
+              <td>✅ 多多飲水</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Healthy Foods -->
+  <section>
+
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="fWwUqrG1dVpPymQNgRB_e";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
